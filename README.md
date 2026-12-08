@@ -15,15 +15,4 @@ A student at a Liceo Scientifico (scientific high school) with a focus on applie
 ---
 [![](https://komarev.com/ghpvc/?username=simonenicholas&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) --># 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=g9c5twpt79-stack&theme=dark&hide_border=true&include_all_commits=false&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=g9c5twpt79-stack&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=g9c5twpt79-stack&theme=dark&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=g9c5twpt79-stack&limit=5&theme=nord&combine_all_yearly_contributions=true)
-
----
-[![](https://komarev.com/ghpvc/?username=g9c5twpt79-stack&icon=1&color=0)](https://visitcount.itsvg.in)
-
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
